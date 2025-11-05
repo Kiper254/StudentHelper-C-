@@ -1,0 +1,15 @@
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\bin\Debug\net10.0\StudentHelper.exe
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\bin\Debug\net10.0\StudentHelper.deps.json
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\bin\Debug\net10.0\StudentHelper.runtimeconfig.json
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\bin\Debug\net10.0\StudentHelper.dll
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\bin\Debug\net10.0\StudentHelper.pdb
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.AssemblyInfoInputs.cache
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.AssemblyInfo.cs
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.csproj.CoreCompileInputs.cache
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.sourcelink.json
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.dll
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\refint\StudentHelper.dll
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.pdb
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\StudentHelper.genruntimeconfig.cache
+C:\Users\4Tp\Desktop\BmiWpf\StudentHelper\StudentHelper\obj\Debug\net10.0\ref\StudentHelper.dll
